@@ -14,7 +14,7 @@ Last Slack report: D0A39B8F3CG 1796128526.701879
 | AR-83289 | Story | To Do | 2026-12-10 |  | planned |  |  |  |  | 2026-12-01: new this sprint. | 2026-12-01 12:35 |
 | AR-118089 | Story | To Do | 2026-12-15 |  | planned |  |  |  |  | 2026-12-01: new this sprint. | 2026-12-01 12:35 |
 | AR-116427 | Story | To Do | 2026-12-17 |  | planned |  |  |  |  | 2026-12-01: new this sprint. | 2026-12-01 12:35 |
-| AR-115532 | Story | To Do | 2026-12-19 |  | planned |  |  |  |  | 2026-12-01 Michal: picked into S17. Low priority, so slotted after AR-116427. Remove the drag insertion indicator's disabled state per Figma node 44372-54547. No existing branch or PR. | 2026-12-01 12:45 |
+| AR-115532 | Story | To Do | 2026-12-02 | yes | planned |  |  |  |  | 2026-12-01 Michal: picked into S17. Low priority, so slotted after AR-116427. Remove the drag insertion indicator's disabled state per Figma node 44372-54547. No existing branch or PR. 2026-12-01 Michal: pin to 2026-12-02. | 2026-12-01 12:50 |
 | AR-118002 | Story | In Review |  |  | done-elsewhere |  |  |  |  | Carried over from S16; Michal branch drivenets/michal/AR-118002-*. | 2026-12-01 12:35 |
 
 ## DAP 2026 S16 (ends 2026-11-30)
