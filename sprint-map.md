@@ -2,6 +2,8 @@
 
 Scheduling rule (Michal, 2026-11-23): Slot is a day (`YYYY-MM-DD`), not am/pm. Any run on or after that day picks the ticket up. Spread tickets evenly over the remaining weekdays, today included.
 
+Maintenance rule (Michal, 2026-12-03): the sprint's "DAP | Design System | Maintenance | DAP <sprint>" Story (AR-120271 for S17, then AR-120272..) is always Michal's and covers deps updates, nightly checks etc. Track it as `done-elsewhere` and take no action on it.
+
 Last Slack report: D0A39B8F3CG 1796287601.921709
 
 ## DAP 2026 S17 (ends 2026-12-21)
@@ -18,7 +20,7 @@ Last Slack report: D0A39B8F3CG 1796287601.921709
 | AR-116427 | Story | To Do | 2026-12-17 |  | planned |  |  |  |  | 2026-12-01: new this sprint. | 2026-12-03 08:46 |
 | AR-115532 | Story | Dev-Done | 2026-12-02 | yes | merged | claude/AR-115532-tree-drop-line-color | [#960](https://github.com/drivenets/design-system/pull/960) | green | posted | 2026-12-01 Michal: picked into S17. Low priority, so slotted after AR-116427. Remove the drag insertion indicator's disabled state per Figma node 44372-54547. No existing branch or PR. 2026-12-01 Michal: pin to 2026-12-02. 2026-12-02: picked up; Jira In Progress. Figma `Part_dragInsertion` (44372-54547) now has only `state=active`: 1px dashed `--border-action-primary`. DsTree drop line used grey `--border` (old disabled look); switched it to `--border-action-primary`. No disallowed-drop line exists, so nothing else to remove. Regression browser test (fails on grey, passes on blue), patch changeset, before/after screenshots (Sortable story mid-drag, preview hidden). Local agent:check green via ds-verifier; my `--full` run failed only on Playwright install (sandbox EPERM); visual tests not run locally (no Docker), CI Visual Tests green. CI all green; review request posted; Jira In Review. 2026-12-02: PR #960 merged 09:42 UTC; Jira already Dev-Done. | 2026-12-02 09:45 |
 | AR-118002 | Story | In Review |  |  | done-elsewhere |  |  |  |  | Carried over from S16; Michal branch drivenets/michal/AR-118002-*. | 2026-12-01 12:35 |
-| AR-120271 | Story | In Progress |  |  | done-elsewhere |  |  |  |  | 2026-12-03: new; S17 Maintenance story, already In Progress (Michal). | 2026-12-03 08:46 |
+| AR-120271 | Story | In Progress |  |  | done-elsewhere |  |  |  |  | 2026-12-03: new; S17 Maintenance story, already In Progress (Michal). 2026-12-03 Michal (in session): Maintenance stories are always his (deps, nightly checks); no autopilot action. | 2026-12-03 11:15 |
 
 ## DAP 2026 S16 (ends 2026-11-30)
 
