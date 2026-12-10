@@ -2,7 +2,7 @@
 
 Scheduling rule (Michal, 2026-11-23): Slot is a day (`YYYY-MM-DD`), not am/pm. Any run on or after that day picks the ticket up. Spread tickets evenly over the remaining weekdays, today included.
 
-Maintenance rule (Michal, 2026-12-03): the sprint's "DAP | Design System | Maintenance | DAP <sprint>" Story (AR-120271 for S17, then AR-120272..) is always Michal's and covers deps updates, nightly checks etc. Track it as `done-elsewhere` and take no action on it. Its SP are not development work: they are left out of dev SP and dev capacity (26 SP minus 2 SP per day off minus Maintenance). Michal marks it Done on the sprint's last Thursday (Michal, 2026-12-10).
+Maintenance rule (Michal, 2026-12-03): the sprint's "DAP | Design System | Maintenance | DAP <sprint>" Story (AR-120271 for S17, then AR-120272..) is always Michal's and covers deps updates, nightly checks etc. Track it as `done-elsewhere` and take no action on it. Its SP are not development work: they are left out of dev SP and dev capacity (26 SP minus 2 SP per day off minus Maintenance). Michal marks it Done on the sprint's last Thursday (Michal, 2026-12-10). Progress counts only Done epics, as in the sprint report (Michal, 2026-12-10).
 
 Days off:
 
@@ -14,7 +14,7 @@ Note (2026-12-08 12:10 run): the 09:00 run's map save wrote back an old-format c
 
 ## DAP 2026 S17 (ends 2026-12-21)
 
-SP: dev 13 / 18.0 (target today 11.1, deadline Thu 2026-12-17) · Maintenance 8 · bugs 0
+SP: done 3 / 18.0 🔴 (expected 8.7, deadline Thu 2026-12-17) · owned 13 (claim target 15.2) · to close in Jira 3 (epics AR-77563, AR-115531, AR-83288) · Maintenance 8 · bugs 0
 
 | Ticket | Type | SP | Assignee | Jira status | Slot | Pinned | State | Branch | PR | CI | Slack | Notes | Updated |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
